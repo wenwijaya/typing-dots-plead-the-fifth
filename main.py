@@ -4,10 +4,19 @@ The joke: a tiny, lived-in detail (toothbrush still in mouth, frozen
 mid-routine) meets the typing dots drafting something momentous --
 a confession -- and then invoking the right to silence instead of
 sending it. The twist lands on the last three words.
+
+Craft notes (reviser pass): the personal detail stays singular so the
+scene reads instantly, and the legal phrase does double duty -- it is
+both the punchline and the literal description of a message that was
+never sent. Nothing here needs a second sentence; the silence is the
+joke, so the program writes exactly one line and stops.
 """
 
 import os
 
+# The entry itself: 91 characters, comfortably inside the 1-140 limit.
+# Kept verbatim on the reviser pass -- rewording would only blunt the
+# confession/Fifth contrast that carries the line.
 LINE = (
     "Toothbrush still in my mouth, I watched the dots draft "
     "a confession \u2014 then plead the Fifth."
